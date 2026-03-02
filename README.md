@@ -3,6 +3,8 @@
 # Java-ws
 这是一个基于 Java 实现的多协议代理服务器，支持 VLESS、Trojan 和 Shadowsocks 协议 over WebSocket，集成哪吒探针服务(v0或v1)，无需三方内核，资源占用更少。
 
+声明：本仓库基于原作者项目进行二次修改，新增 Komari 自用集成。请优先支持原作者项目。
+
 ---
 
 Telegram交流反馈群组：https://t.me/eooceu
